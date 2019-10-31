@@ -25,3 +25,4 @@
 
 `2019-10-24`조회페이지에서 신청자의 정보를 1건 조회하는 페이지를 추가
 ### AAR
+![aar](https://github.com/kyunjun98/Course_Registration-1/blob/master/aar.jpg)
